@@ -1,6 +1,7 @@
 import { Outlet } from "react-router-dom"
 
-const Auth = () => {
+const AuthLayout
+ = () => {
   return (
     <div>
       <Outlet/>
@@ -8,4 +9,4 @@ const Auth = () => {
   )
 }
 
-export default Auth
+export default AuthLayout

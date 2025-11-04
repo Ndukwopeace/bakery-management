@@ -1,4 +1,3 @@
-import React from "react";
 import { Link } from "react-router-dom";
 
 const Signup = () => {
@@ -105,7 +104,7 @@ const Signup = () => {
 
         <p className="text-sm text-center text-gray-600 mt-6">
           Already have an account?{" "}
-          <Link to={"login"} className="text-blue-600 font-medium hover:underline">
+          <Link to={"/auth/login"} className="text-blue-600 font-medium hover:underline">
             Login
           </Link>
         </p>

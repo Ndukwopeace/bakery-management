@@ -1,7 +1,7 @@
-import React from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 const Login = () => {
+  const navigate = useNavigate()
   return (
     <div className="flex items-center justify-center min-h-[80vh] sm:min-h-screen bg-gray-100 px-4">
       <div className="bg-white shadow-lg rounded-2xl p-8 w-full sm:w-96 md:w-[28rem]">
@@ -52,6 +52,7 @@ const Login = () => {
           <button
             type="submit"
             className="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition duration-300"
+            onClick={()=>navigate('/dashboard')}
           >
             Login
           </button>
@@ -59,7 +60,7 @@ const Login = () => {
 
         <p className="text-sm text-center text-gray-600 mt-6">
           Don’t have an account?{" "}
-          <Link to={"signup"} className="text-blue-600 font-medium hover:underline">
+          <Link to={"/auth/signup"} className="text-blue-600 font-medium hover:underline">
             Sign up
           </Link>
         </p>
